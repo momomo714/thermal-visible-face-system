@@ -1,0 +1,11 @@
+# 前端与核心层最小依赖（无需 torch 即可跑通 demo）
+streamlit>=1.30
+protobuf>=4.0
+Pillow>=9.0
+numpy>=1.23
+
+# 可选：接入真实模型与完整指标时再安装
+# torch>=2.0
+# opencv-python>=4.8
+# pandas>=2.0
+# lpips

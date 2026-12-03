@@ -1,0 +1,19 @@
+# 运行产物（每次生成自动生成，不应提交）
+outputs/
+data/results/
+*.png.bak
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 环境与编辑器
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Streamlit 运行缓存
+.streamlit/secrets.toml
