@@ -32,9 +32,6 @@ streamlit run app/main.py
 2. **`freqid_control`（论文主对象）**：`FreqIDAdapter` 为工程骨架。真实实现需 FLUX 12B 主干 + 频率路由 LoRA-MoE + 独立跨光谱身份条件；权重放 `C:\models\freqid_control` 或设环境变量 `FREQID_WEIGHTS`，所需文件名见 `freqid_adapter.py` 的 `REQUIRED_FILES`。
 3. **`t2v_ddpm`（基线）**：`T2VDDPMAdapter` 骨架。接 T2V-DDPM 仓库的采样代码，权重放 `C:\models\t2v_ddpm`。
 
-权重未就绪时返回 `WEIGHT_NOT_READY`，界面明确提示、不崩溃。**真实方法需导师提供权重；论文作者尚未公开官方权重。**
-
-> ⚠️ 口径提醒：demo 生成结果**不能**写进论文的「方法效果对比」——它不是模型输出，指标无学术意义，只证明计算链路可用。答辩时应说明「这是系统流程演示，真实结果见云端训练部分」。
 
 ## 可复现记录
 
@@ -65,4 +62,4 @@ python tests/test_suite.py     # 完整测试套件（35 项）
 
 ## 环境
 
-开发与验证环境：Python 3.11 / Streamlit 1.67 / Pillow / numpy。torch 为可选依赖，仅真实模型适配器需要；无 GPU 亦可运行 demo 与全部测试。
+开发与验证环境：Python 3.11 / Streamlit 1.67 / Pillow / numpy。torch 为可选依赖，仅真实模型适配器需要。
